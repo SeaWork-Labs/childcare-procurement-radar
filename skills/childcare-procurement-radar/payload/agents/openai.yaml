@@ -1,0 +1,22 @@
+version: "3.1.1"
+display_name: "保标·托育商机雷达"
+display_name_en: "Childcare Procurement Radar"
+short_description: "查找托育及婴幼儿照护相关招采线索，保留来源并说明核验边界"
+description: "按用户指定的地区、日期和托育主题词查询招标、中标及采购意向公告。默认近30天第1页；分析默认近6个月并披露样本范围、金额口径及限制。命中词仅用于发现候选，重要判断须以公告和采购文件原文核验。"
+default_prompt: "使用 $childcare-procurement-radar 查找并整理托育相关招采线索，默认近30天第1页，保留来源并说明样本范围和待核验事项。"
+examples_zh:
+  - "查江苏近30天托育服务相关招标和采购意向，先看第1页，列出标题、地区、采购人、公告阶段和原文链接。"
+  - "找全国近30天婴幼儿照护设施相关采购公告，整理首页候选，说明命中依据及待核验信息。"
+  - "分析广东近6个月托育相关招采样本，区分招标、结果与采购意向，说明样本覆盖、金额口径和限制。"
+examples_en:
+  - "Find childcare-service tenders and procurement intentions in Jiangsu from the past 30 days. Start with page one and show title, region, purchaser, notice stage, and source link."
+  - "Find procurement notices related to infant-care facilities nationwide from the past 30 days. Organize page-one candidates and explain matches and items to verify."
+  - "Analyze childcare procurement samples in Guangdong over the past six months. Separate tenders, results, and intentions, and disclose coverage, amount definitions, and limits."
+interface:
+  display_name: "保标·托育商机雷达"
+  short_description: "查找托育及婴幼儿照护相关招采线索，保留来源并说明核验边界"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $childcare-procurement-radar 查找并整理托育相关招采线索，默认近30天第1页。"
+policy:
+  allow_implicit_invocation: true
